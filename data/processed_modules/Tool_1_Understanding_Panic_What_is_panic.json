@@ -1,0 +1,44 @@
+{
+    "technique_name": "Understanding Panic",
+    "category": "CBT",
+    "therapeutic_goal": "To reduce the fear and frequency of panic attacks through understanding and addressing catastrophic misinterpretations.",
+    "emotion_targets": [
+        "Anxious",
+        "Scared",
+        "Nervous",
+        "Irritable",
+        "Depressed"
+    ],
+    "use_case_patterns": [
+        "Recurrent panic attacks",
+        "Unexpected panic attacks",
+        "Night time panics",
+        "Avoidance of certain situations"
+    ],
+    "steps": [
+        [
+            1,
+            "Identify the physical symptoms and catastrophic misinterpretations associated with panic."
+        ],
+        [
+            2,
+            "Understand that these symptoms are not harmful but part of an anxiety response."
+        ],
+        [
+            3,
+            "Recognize the cycle where focusing on symptoms increases distress."
+        ],
+        [
+            4,
+            "Challenge catastrophic thoughts by providing evidence-based counterarguments."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If panic attacks continue despite intervention",
+        "If avoidance behaviors significantly impact daily life"
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust CBT Skills Training Book Wellbeing Services"
+}

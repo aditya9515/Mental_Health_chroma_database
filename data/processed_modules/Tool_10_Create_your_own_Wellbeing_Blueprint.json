@@ -1,0 +1,52 @@
+{
+    "technique_name": "Create your own Wellbeing Blueprint",
+    "category": "CBT",
+    "therapeutic_goal": "Prevent future relapse and maintain mental well-being by identifying potential challenges and planning coping strategies.",
+    "emotion_targets": [
+        "Anxiety",
+        "Depression",
+        "Stress"
+    ],
+    "use_case_patterns": [
+        "Individual self-reflection",
+        "Personalized relapse prevention plan creation"
+    ],
+    "steps": [
+        [
+            1,
+            "Reflect on the most helpful aspects of CBT tools used previously."
+        ],
+        [
+            2,
+            "Plan how to continue applying and expanding learned techniques."
+        ],
+        [
+            3,
+            "Set specific one-year goals related to mental health improvement."
+        ],
+        [
+            4,
+            "Identify warning signs that indicate a potential worsening of symptoms."
+        ],
+        [
+            5,
+            "Develop strategies for maintaining well-being when facing difficulties."
+        ],
+        [
+            6,
+            "List daily, weekly, and monthly activities that contribute positively to well-being."
+        ],
+        [
+            7,
+            "Identify support networks or professionals who can be contacted during times of need."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If you feel overwhelmed by your mental health issues.",
+        "If the strategies developed are not effective in managing symptoms over time."
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust, CBT Skills Training Book Wellbeing Services (March 2016)"
+}

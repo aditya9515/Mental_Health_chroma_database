@@ -1,0 +1,52 @@
+{
+    "technique_name": "Problem Solving",
+    "category": "CBT",
+    "therapeutic_goal": "To help individuals identify and solve current, realistic problems in a practical way.",
+    "emotion_targets": [
+        "anxiety",
+        "worry",
+        "low mood"
+    ],
+    "use_case_patterns": [
+        "workplace issues",
+        "personal life conflicts",
+        "planning and organization"
+    ],
+    "steps": [
+        [
+            1,
+            "Identify the problem"
+        ],
+        [
+            2,
+            "Identify all possible solutions"
+        ],
+        [
+            3,
+            "Evaluate pros and cons of each solution"
+        ],
+        [
+            4,
+            "Select a solution based on evaluation"
+        ],
+        [
+            5,
+            "Plan the steps needed to implement the chosen solution"
+        ],
+        [
+            6,
+            "Do (put the plan into action)"
+        ],
+        [
+            7,
+            "Review the outcome"
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If the problem cannot be resolved through this approach, consider seeking professional help or alternative strategies."
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust CBT Skills Training Book Wellbeing Services"
+}

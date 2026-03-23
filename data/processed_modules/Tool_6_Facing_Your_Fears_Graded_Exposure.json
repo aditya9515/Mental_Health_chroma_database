@@ -1,0 +1,52 @@
+{
+    "technique_name": "Graded Exposure",
+    "category": "CBT",
+    "therapeutic_goal": "To reduce the level of anxiety associated with feared situations by gradually facing them without avoidance.",
+    "emotion_targets": [
+        "Anxiety",
+        "Fear"
+    ],
+    "use_case_patterns": [
+        "Avoiding situations due to high levels of anxiety or fear",
+        "Phobias and specific fears"
+    ],
+    "steps": [
+        [
+            1,
+            "Make a list of the objects or situations which cause you anxiety."
+        ],
+        [
+            2,
+            "Rank this list in order of difficulty from the least anxiety provoking to the most."
+        ],
+        [
+            3,
+            "Use this list to create your graded ladder for exposure."
+        ],
+        [
+            4,
+            "Use your exposure diary to record your progress."
+        ],
+        [
+            5,
+            "Start with the first step and make sure that it\u2019s not too difficult."
+        ],
+        [
+            6,
+            "Each time you face a situation, stay in it until your anxiety levels have reduced by at least half of what they were originally."
+        ],
+        [
+            7,
+            "Repeat each step at least four or five times in the same week if possible. Once you are able to better cope in each of these situations, or your anxiety before the exercise has reduced, move on to the next step on your anxiety ladder."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If anxiety levels increase significantly during an exposure task",
+        "If safety behaviors are used and not eliminated over time",
+        "If progress is consistently slow or non-existent after several sessions"
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust, CBT Skills Training Book Wellbeing Services"
+}

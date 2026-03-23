@@ -1,0 +1,47 @@
+{
+    "technique_name": "Increasing Physical Activity",
+    "category": "CBT",
+    "therapeutic_goal": "To improve physical health and reduce the risk of chronic diseases.",
+    "emotion_targets": [
+        "Anxiety",
+        "Depression"
+    ],
+    "use_case_patterns": [
+        "Individuals with sedentary lifestyle habits",
+        "Those looking to improve overall health"
+    ],
+    "steps": [
+        [
+            1,
+            "Identify current level of physical activity and set realistic goals."
+        ],
+        [
+            2,
+            "Educate on the benefits of increasing physical activity, including weight management, cardiovascular health, and improved mood."
+        ],
+        [
+            3,
+            "Recommend moderate-intensity activities such as fast walking, hiking, cycling, or skateboarding for 30 minutes daily over five days a week."
+        ],
+        [
+            4,
+            "Introduce vigorous-intensity activities like jogging, swimming fast, sports, fast cycling, or martial arts, ensuring these are done with appropriate effort and breathing rates."
+        ],
+        [
+            5,
+            "Incorporate muscle-strengthening activities such as push-ups, sit-ups, yoga, and heavy gardening in sets of 8-12 repetitions for 2-3 sets each session."
+        ],
+        [
+            6,
+            "Regularly monitor progress and adjust activity levels based on individual needs and feedback."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "Persistent pain or injury during physical activity",
+        "No improvement in mood or health after several weeks of intervention"
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust, CBT Skills Training Book Wellbeing Services"
+}

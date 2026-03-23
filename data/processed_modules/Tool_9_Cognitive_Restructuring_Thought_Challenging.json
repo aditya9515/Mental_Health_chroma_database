@@ -1,0 +1,66 @@
+{
+    "technique_name": "Cognitive Restructuring",
+    "category": "CBT",
+    "therapeutic_goal": "To manage negative thoughts and reduce emotional distress through evidence-based thinking.",
+    "emotion_targets": [
+        "anxiety",
+        "low mood"
+    ],
+    "use_case_patterns": [
+        "identifying and challenging negative automatic thoughts in various situations"
+    ],
+    "steps": [
+        [
+            1,
+            "Identify a specific situation when you felt a certain negative emotional state (e.g., anxiety, depression)."
+        ],
+        [
+            2,
+            "Label the emotion (e.g., depressed, anxious, low, sad)."
+        ],
+        [
+            3,
+            "Rate the intensity of the emotion - 0-100%. "
+        ],
+        [
+            4,
+            "Identify the NATs that were running through your mind at the time. "
+        ],
+        [
+            5,
+            "Rate your belief in the thoughts (when you were in the situation) 0-100%. "
+        ],
+        [
+            6,
+            "Identify your 'hot thought'. The only thought we will challenge - the one which causes the most emotional distress for you, normally with a belief rating of 60% or more. "
+        ],
+        [
+            7,
+            "Identify evidence (facts) for the 'hot' thought. "
+        ],
+        [
+            8,
+            "Identify evidence (facts) against the 'hot' thought. "
+        ],
+        [
+            9,
+            "Once the evidence for and against has been collected, reconsider your thought in light of the evidence. Use the facts gathered in stage 3 and combine them with 'and', 'or', 'but' to come up with a more revised, balanced thought. "
+        ],
+        [
+            10,
+            "Rate belief in the new revised (balanced) thought. "
+        ],
+        [
+            11,
+            "Re-rate the emotion in light of revised (balanced) thought. "
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "The individual is unable to identify or rate their thoughts and emotions effectively.",
+        "The technique does not lead to a reduction in emotional distress after repeated attempts."
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust, CBT Skills Training Book Wellbeing Services"
+}

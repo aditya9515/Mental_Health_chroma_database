@@ -1,0 +1,74 @@
+{
+    "technique_name": "Healthy Eating",
+    "category": "CBT",
+    "therapeutic_goal": "To reduce the risk of obesity, heart disease and diabetes by adopting a healthy diet and lifestyle.",
+    "emotion_targets": [
+        "NAN"
+    ],
+    "use_case_patterns": [
+        "Managing weight",
+        "Improving overall health",
+        "Reducing risk factors for chronic diseases"
+    ],
+    "steps": [
+        [
+            1,
+            "Identify current eating habits"
+        ],
+        [
+            2,
+            "Set realistic goals for daily calorie intake based on activity level (around 2500 calories/day for men and around 2000 calories/day for women)"
+        ],
+        [
+            3,
+            "Include a variety of foods in the diet to ensure nutrient balance"
+        ],
+        [
+            4,
+            "Eat breakfast regularly (e.g., wholemeal cereal with sliced fruit)"
+        ],
+        [
+            5,
+            "Consume at least five portions of fruits and vegetables daily"
+        ],
+        [
+            6,
+            "Have two portions of fish per week, including oily fish once a week"
+        ],
+        [
+            7,
+            "Include starchy foods in the diet (around one-third of the total intake, prefer wholegrain options)"
+        ],
+        [
+            8,
+            "Reduce saturated fat intake by using vegetable oil or reduced-fat spreads instead of butter or lard"
+        ],
+        [
+            9,
+            "Choose lean cuts of meat and remove visible fat where possible"
+        ],
+        [
+            10,
+            "Eat food rich in unsaturated fats (e.g., oily fish and avocados) when avoiding saturated fats"
+        ],
+        [
+            11,
+            "Limit intake of sugars by reducing consumption of high-sugar drinks and foods with added sugars"
+        ],
+        [
+            12,
+            "Check food labels for salt content and aim to consume no more than 6g per day"
+        ],
+        [
+            13,
+            "Stay hydrated (drink around 1.2 litres of water, milk or fruit juice daily)"
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If diet changes are not adopted after several weeks, consider seeking professional dietary advice"
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust CBT Skills Training Book Wellbeing Services"
+}

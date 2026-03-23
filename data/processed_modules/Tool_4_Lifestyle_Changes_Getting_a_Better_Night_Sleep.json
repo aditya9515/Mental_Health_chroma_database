@@ -1,0 +1,87 @@
+{
+    "technique_name": "Lifestyle Changes for Improved Sleep",
+    "category": "CBT",
+    "therapeutic_goal": "Improving sleep quality and quantity to address insomnia or poor sleep patterns",
+    "emotion_targets": [
+        "Anxiety",
+        "Stress"
+    ],
+    "use_case_patterns": [
+        "Individuals experiencing difficulty sleeping",
+        "Those who struggle with maintaining a regular sleep schedule"
+    ],
+    "steps": [
+        [
+            1,
+            "Don\u2019t go to bed unless you are sleepy. Read a book, listen to soft music or browse through a magazine."
+        ],
+        [
+            2,
+            "Avoid watching TV or using electronic devices (tablets, computers or mobile phones) before bedtime."
+        ],
+        [
+            3,
+            "If not asleep after 15 minutes, get out of bed and find something relaxing."
+        ],
+        [
+            4,
+            "Establish a routine that helps you relax each night. Examples include a warm bath, getting into pyjamas, or reading away from your bedroom."
+        ],
+        [
+            5,
+            "Go to bed and get up at the same time every day, including weekends and holidays."
+        ],
+        [
+            6,
+            "Avoid taking naps. If needed, limit naps to less than half an hour."
+        ],
+        [
+            7,
+            "Keep a regular schedule for meals, medications, chores, and other activities."
+        ],
+        [
+            8,
+            "Use your bedroom only for sleep and sex; avoid reading, writing, eating, watching TV or using electronic devices in bed."
+        ],
+        [
+            9,
+            "Limit caffeine intake, especially four hours before bedtime. This includes tea, coffee, and chocolate."
+        ],
+        [
+            10,
+            "Do not use nicotine before bed as it is a stimulant."
+        ],
+        [
+            11,
+            "Avoid alcohol to help with sleep problems, despite the common myth that it aids in sleep; it actually disrupts sleep later in the night."
+        ],
+        [
+            12,
+            "Don\u2019t go to bed hungry but avoid eating a big meal near bedtime."
+        ],
+        [
+            13,
+            "Sleeping pills are a short-term solution and not usually prescribed for long-term use due to side effects. Consult your GP before stopping their use."
+        ],
+        [
+            14,
+            "Keep the bedroom dark, quiet, cool, and ensure that your mattress is comfortable."
+        ],
+        [
+            15,
+            "Avoid having clocks on display in the bedroom."
+        ],
+        [
+            16,
+            "Have a pen and paper or worry diary next to the bed for writing down anxious thoughts for later addressing."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If you experience persistent sleep issues despite implementing these steps.",
+        "If you have a history of mental health conditions that may affect your sleep."
+    ],
+    "source_reference": "30, 31 Hertfordshire Partnership University NHS Foundation Trust CBT Skills Training Book Wellbeing Services"
+}

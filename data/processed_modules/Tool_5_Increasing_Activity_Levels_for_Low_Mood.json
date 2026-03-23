@@ -1,0 +1,42 @@
+{
+    "technique_name": "Behavioural Activation",
+    "category": "CBT",
+    "therapeutic_goal": "Increase activity levels to break the cycle of low mood and depression.",
+    "emotion_targets": [
+        "Low mood",
+        "Depression"
+    ],
+    "use_case_patterns": [
+        "Individuals experiencing low mood or depression who have reduced their activities due to negative emotions."
+    ],
+    "steps": [
+        [
+            1,
+            "Create a list of Routine, Necessary and Pleasurable activities \u2013 things you would like to be doing, things you may have stopped doing since you felt low"
+        ],
+        [
+            2,
+            "Create a hierarchy of the list you just made in step one \u2013 slot each activity in either easy, medium, or difficult in the hierarchy. Make sure you include each type of activity \u2013 routine, necessary and pleasurable"
+        ],
+        [
+            3,
+            "Schedule the activities using a blank activity diary \u2013 put in a mixture of activities."
+        ],
+        [
+            4,
+            "Start with the easiest activities first. Small and regular activities can be best to start with and then you can build in other activities over time. Use SMART goals to make your activities detailed, for instance, to go for a ten minute walk with the dog every morning around 10 a.m."
+        ],
+        [
+            5,
+            "Do them! - do the activity. Remember, follow the plan and not the mood."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If there is no improvement in mood after several weeks of consistent application",
+        "If symptoms worsen or new issues arise"
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust, CBT Skills Training Book Wellbeing Services."
+}

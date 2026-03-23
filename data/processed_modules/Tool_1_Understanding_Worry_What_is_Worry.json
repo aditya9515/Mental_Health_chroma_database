@@ -1,0 +1,46 @@
+{
+    "technique_name": "Understanding Worry",
+    "category": "CBT",
+    "therapeutic_goal": "To identify and manage unproductive worry that is causing distress.",
+    "emotion_targets": [
+        "anxiety",
+        "irritability",
+        "fatigue",
+        "difficulty concentrating",
+        "muscle aches",
+        "sleep problems"
+    ],
+    "use_case_patterns": [
+        "When experiencing chronic worrying about uncertain, unpredictable, or uncontrollable situations.",
+        "When noticing that worries are jumping around and affecting daily functioning."
+    ],
+    "steps": [
+        [
+            1,
+            "Identify the types of worry: productive (helpful) vs unproductive (harmful)."
+        ],
+        [
+            2,
+            "Recognize when your worry is about uncertain, unpredictable, or uncontrollable situations."
+        ],
+        [
+            3,
+            "Acknowledge that worrying about these things can lead to anxiety and other negative emotions."
+        ],
+        [
+            4,
+            "Understand the cycle of worry and its impact on confidence and sleep."
+        ],
+        [
+            5,
+            "Implement techniques learned in sessions to manage unproductive worries."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If worrying becomes overwhelming or if there is a significant decline in daily functioning."
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust CBT Skills Training Book Wellbeing Services"
+}

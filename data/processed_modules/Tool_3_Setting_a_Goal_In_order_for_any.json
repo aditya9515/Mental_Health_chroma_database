@@ -1,0 +1,52 @@
+{
+    "technique_name": "Setting SMART Goals",
+    "category": "CBT",
+    "therapeutic_goal": "To help individuals set and achieve specific, measurable, achievable, relevant, and time-limited goals to improve their mental health.",
+    "emotion_targets": [
+        "anxiety",
+        "low mood"
+    ],
+    "use_case_patterns": [
+        "self-help",
+        "personal development",
+        "mental health improvement"
+    ],
+    "steps": [
+        [
+            1,
+            "Identify your goals and triggers."
+        ],
+        [
+            2,
+            "Define what you are unhappy with currently (triggers) to identify necessary changes for improved mental well-being (goals)."
+        ],
+        [
+            3,
+            "Break down long-term goals into short or medium-term steps if needed."
+        ],
+        [
+            4,
+            "Write specific, measurable, achievable, relevant, and time-limited SMART goals."
+        ],
+        [
+            5,
+            "Review potential obstacles that may prevent you from achieving your goals."
+        ],
+        [
+            6,
+            "Develop solutions to overcome these obstacles."
+        ],
+        [
+            7,
+            "Regularly review and adjust goals as necessary based on progress and changing circumstances."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If progress is not seen after a significant period of time despite following all steps.",
+        "If there are persistent issues with setting or achieving goals."
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust, CBT Skills Training Book Wellbeing Services"
+}

@@ -1,0 +1,48 @@
+{
+    "technique_name": "Understanding Anxiety",
+    "category": "CBT",
+    "therapeutic_goal": "Educating clients about the nature and function of anxiety, including its biological basis and impact on physical and emotional well-being.",
+    "emotion_targets": [
+        "anxious",
+        "scared",
+        "nervous",
+        "irritable",
+        "depressed"
+    ],
+    "use_case_patterns": [
+        "situations where clients experience anxiety symptoms before or during events such as exams, presentations, or crossing the road."
+    ],
+    "steps": [
+        [
+            1,
+            "Define and explain the concept of anxiety, including its range from normal worry to extreme fear or terror."
+        ],
+        [
+            2,
+            "Discuss the role of anxiety in survival mechanisms, using analogies with physical pain for safety."
+        ],
+        [
+            3,
+            "Explain the fight or flight response, detailing how it is triggered by perceived danger and its physiological effects."
+        ],
+        [
+            4,
+            "Provide a list of physical symptoms associated with anxiety, explaining their purpose from an evolutionary perspective."
+        ],
+        [
+            5,
+            "Present clients with lists of thoughts, emotions, physical symptoms, and behaviors commonly experienced during anxiety episodes."
+        ],
+        [
+            6,
+            "Encourage self-reflection on how anxiety affects the client's daily life and well-being."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "Clients express feelings of severe or unmanageable anxiety that are interfering with their ability to function in everyday life."
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust CBT Skills Training Book Wellbeing Services"
+}

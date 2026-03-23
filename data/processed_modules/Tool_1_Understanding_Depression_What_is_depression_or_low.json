@@ -1,0 +1,54 @@
+{
+    "technique_name": "Understanding Depression",
+    "category": "CBT",
+    "therapeutic_goal": "To help individuals recognize and understand the nature of depression, its symptoms, and the impact on their thoughts, emotions, and behaviors.",
+    "emotion_targets": [
+        "Depressed",
+        "Sad",
+        "Lethargic",
+        "Irritable",
+        "Suicidal"
+    ],
+    "use_case_patterns": [
+        "Identifying negative thought patterns during periods of low mood or depression",
+        "Recognizing physical symptoms associated with depression"
+    ],
+    "steps": [
+        [
+            1,
+            "Identify the signs and symptoms of depression in oneself or others."
+        ],
+        [
+            2,
+            "Recognize how negative thoughts can spiral into a vicious cycle of low mood and unhelpful behaviors."
+        ],
+        [
+            3,
+            "Explore the relationship between thought patterns, emotions, and physical symptoms during periods of depression."
+        ],
+        [
+            4,
+            "Understand that biological factors, such as serotonin levels, contribute to depressive symptoms but are not the sole cause."
+        ],
+        [
+            5,
+            "Acknowledge the impact of negative thoughts on self-perception and behavior."
+        ],
+        [
+            6,
+            "Encourage seeking help from a GP or mental health services if suicidal thoughts arise."
+        ],
+        [
+            7,
+            "Educate about the importance of managing medications as prescribed by healthcare professionals."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "Suicidal ideation becomes unmanageable",
+        "Severe physical symptoms that do not improve with standard care"
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust CBT Skills Training Book Wellbeing Services"
+}

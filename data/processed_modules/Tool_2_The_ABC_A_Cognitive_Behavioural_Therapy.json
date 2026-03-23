@@ -1,0 +1,43 @@
+{
+    "technique_name": "The ABC Model",
+    "category": "CBT",
+    "therapeutic_goal": "Identify and challenge negative thoughts, physical symptoms, and behaviors to reduce emotional distress.",
+    "emotion_targets": [
+        "Anxiety",
+        "Low mood"
+    ],
+    "use_case_patterns": [
+        "Identifying situations leading to anxiety or low mood",
+        "Challenging negative automatic thoughts (NATs)"
+    ],
+    "steps": [
+        [
+            1,
+            "Identify the situation that triggered the emotion."
+        ],
+        [
+            2,
+            "List the negative thoughts (cognitions) associated with the situation."
+        ],
+        [
+            3,
+            "Describe the physical sensations and behaviors that occurred in response to the situation."
+        ],
+        [
+            4,
+            "Examine how these elements reinforce each other in a vicious cycle."
+        ],
+        [
+            5,
+            "Challenge and reframe the negative thoughts to more balanced perspectives."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If symptoms persist or worsen despite interventions",
+        "If emotional distress is severe or unmanageable"
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust CBT Skills Training Book Wellbeing Services"
+}

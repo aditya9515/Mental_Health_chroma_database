@@ -1,0 +1,44 @@
+{
+    "technique_name": "Containing Worry",
+    "category": "CBT",
+    "therapeutic_goal": "To manage and reduce worry by containing it to a specific time of the day, allowing for better control over one's thoughts and emotions.",
+    "emotion_targets": [
+        "anxiety",
+        "overwhelm"
+    ],
+    "use_case_patterns": [
+        "when experiencing unmanageable worry",
+        "when dealing with hypothetical worries based on uncertainty",
+        "when trying to deal with practical concerns in real-time"
+    ],
+    "steps": [
+        [
+            1,
+            "Make an appointment to contain your worry by planning a short time for yourself to worry (e.g., 8pm) and how long for (e.g., 20 minutes)."
+        ],
+        [
+            2,
+            "Write down your worries when they occur outside the planned worry appointment in a worry diary. If it\u2019s a practical worry, deal with it there and then or plan a suitable time to address it."
+        ],
+        [
+            3,
+            "Refocus on the present moment by using your five senses (smell of cooking, taste of food, sound of rain, touch of steering wheel, sight of car in front)."
+        ],
+        [
+            4,
+            "During the scheduled appointment, worry as much as you like about the worries you\u2019ve written down. Choose one to start with and reflect on any that are no longer an issue."
+        ],
+        [
+            5,
+            "Ensure only worrying about the worries written down in the diary during your appointment time. Any new worries must be added for the next day's worry appointment."
+        ]
+    ],
+    "contraindications": [
+        "NAN"
+    ],
+    "escalate_if": [
+        "If you find yourself unable to manage your worries outside of your designated worry time, or if your anxiety significantly increases.",
+        "If you feel overwhelmed and need immediate support."
+    ],
+    "source_reference": "Hertfordshire Partnership University NHS Foundation Trust CBT Skills Training Book Wellbeing Services"
+}
